@@ -1,0 +1,781 @@
+{
+  "project": "Amer Karim Column Buckling",
+  "generated_by": "tools/gen_demo.py",
+  "generated_at": "2026-12-11T10:30:16+00:00",
+  "source": "build/buckling (C solver in src/buckling.c)",
+  "curve": [
+    {
+      "length": 0.1,
+      "slenderness": 8,
+      "stress_mpa": 249.4934
+    },
+    {
+      "length": 0.15,
+      "slenderness": 12,
+      "stress_mpa": 248.8601
+    },
+    {
+      "length": 0.2,
+      "slenderness": 16,
+      "stress_mpa": 247.9736
+    },
+    {
+      "length": 0.25,
+      "slenderness": 20,
+      "stress_mpa": 246.8337
+    },
+    {
+      "length": 0.3,
+      "slenderness": 24,
+      "stress_mpa": 245.4405
+    },
+    {
+      "length": 0.35,
+      "slenderness": 28,
+      "stress_mpa": 243.7941
+    },
+    {
+      "length": 0.4,
+      "slenderness": 32,
+      "stress_mpa": 241.8943
+    },
+    {
+      "length": 0.45,
+      "slenderness": 36,
+      "stress_mpa": 239.7412
+    },
+    {
+      "length": 0.5,
+      "slenderness": 40,
+      "stress_mpa": 237.3349
+    },
+    {
+      "length": 0.55,
+      "slenderness": 44,
+      "stress_mpa": 234.6752
+    },
+    {
+      "length": 0.6,
+      "slenderness": 48,
+      "stress_mpa": 231.7622
+    },
+    {
+      "length": 0.65,
+      "slenderness": 52,
+      "stress_mpa": 228.5959
+    },
+    {
+      "length": 0.7,
+      "slenderness": 56,
+      "stress_mpa": 225.1763
+    },
+    {
+      "length": 0.75,
+      "slenderness": 60,
+      "stress_mpa": 221.5034
+    },
+    {
+      "length": 0.8,
+      "slenderness": 64,
+      "stress_mpa": 217.5772
+    },
+    {
+      "length": 0.85,
+      "slenderness": 68,
+      "stress_mpa": 213.3977
+    },
+    {
+      "length": 0.9,
+      "slenderness": 72,
+      "stress_mpa": 208.9649
+    },
+    {
+      "length": 0.95,
+      "slenderness": 76,
+      "stress_mpa": 204.2788
+    },
+    {
+      "length": 1.0,
+      "slenderness": 80,
+      "stress_mpa": 199.3394
+    },
+    {
+      "length": 1.05,
+      "slenderness": 84,
+      "stress_mpa": 194.1467
+    },
+    {
+      "length": 1.1,
+      "slenderness": 88,
+      "stress_mpa": 188.7007
+    },
+    {
+      "length": 1.15,
+      "slenderness": 92,
+      "stress_mpa": 183.0014
+    },
+    {
+      "length": 1.2,
+      "slenderness": 96,
+      "stress_mpa": 177.0487
+    },
+    {
+      "length": 1.25,
+      "slenderness": 100,
+      "stress_mpa": 170.8428
+    },
+    {
+      "length": 1.3,
+      "slenderness": 104,
+      "stress_mpa": 164.3836
+    },
+    {
+      "length": 1.35,
+      "slenderness": 108,
+      "stress_mpa": 157.6711
+    },
+    {
+      "length": 1.4,
+      "slenderness": 112,
+      "stress_mpa": 150.7052
+    },
+    {
+      "length": 1.45,
+      "slenderness": 116,
+      "stress_mpa": 143.4861
+    },
+    {
+      "length": 1.5,
+      "slenderness": 120,
+      "stress_mpa": 136.0137
+    },
+    {
+      "length": 1.55,
+      "slenderness": 124,
+      "stress_mpa": 128.2879
+    },
+    {
+      "length": 1.6,
+      "slenderness": 128,
+      "stress_mpa": 120.4786
+    },
+    {
+      "length": 1.65,
+      "slenderness": 132,
+      "stress_mpa": 113.2875
+    },
+    {
+      "length": 1.7,
+      "slenderness": 136,
+      "stress_mpa": 106.7215
+    },
+    {
+      "length": 1.75,
+      "slenderness": 140,
+      "stress_mpa": 100.7102
+    },
+    {
+      "length": 1.8,
+      "slenderness": 144,
+      "stress_mpa": 95.1929
+    },
+    {
+      "length": 1.85,
+      "slenderness": 148,
+      "stress_mpa": 90.1169
+    },
+    {
+      "length": 1.9,
+      "slenderness": 152,
+      "stress_mpa": 85.4363
+    },
+    {
+      "length": 1.95,
+      "slenderness": 156,
+      "stress_mpa": 81.1111
+    },
+    {
+      "length": 2.0,
+      "slenderness": 160,
+      "stress_mpa": 77.1063
+    },
+    {
+      "length": 2.05,
+      "slenderness": 164,
+      "stress_mpa": 73.3909
+    },
+    {
+      "length": 2.1,
+      "slenderness": 168,
+      "stress_mpa": 69.9377
+    },
+    {
+      "length": 2.15,
+      "slenderness": 172,
+      "stress_mpa": 66.7226
+    },
+    {
+      "length": 2.2,
+      "slenderness": 176,
+      "stress_mpa": 63.7242
+    },
+    {
+      "length": 2.25,
+      "slenderness": 180,
+      "stress_mpa": 60.9235
+    },
+    {
+      "length": 2.3,
+      "slenderness": 184,
+      "stress_mpa": 58.3034
+    },
+    {
+      "length": 2.35,
+      "slenderness": 188,
+      "stress_mpa": 55.8488
+    },
+    {
+      "length": 2.4,
+      "slenderness": 192,
+      "stress_mpa": 53.546
+    },
+    {
+      "length": 2.45,
+      "slenderness": 196,
+      "stress_mpa": 51.3828
+    },
+    {
+      "length": 2.5,
+      "slenderness": 200,
+      "stress_mpa": 49.348
+    },
+    {
+      "length": 2.55,
+      "slenderness": 204,
+      "stress_mpa": 47.4318
+    },
+    {
+      "length": 2.6,
+      "slenderness": 208,
+      "stress_mpa": 45.625
+    },
+    {
+      "length": 2.65,
+      "slenderness": 212,
+      "stress_mpa": 43.9196
+    },
+    {
+      "length": 2.7,
+      "slenderness": 216,
+      "stress_mpa": 42.308
+    },
+    {
+      "length": 2.75,
+      "slenderness": 220,
+      "stress_mpa": 40.7835
+    },
+    {
+      "length": 2.8,
+      "slenderness": 224,
+      "stress_mpa": 39.3399
+    },
+    {
+      "length": 2.85,
+      "slenderness": 228,
+      "stress_mpa": 37.9717
+    },
+    {
+      "length": 2.9,
+      "slenderness": 232,
+      "stress_mpa": 36.6736
+    },
+    {
+      "length": 2.95,
+      "slenderness": 236,
+      "stress_mpa": 35.441
+    },
+    {
+      "length": 3.0,
+      "slenderness": 240,
+      "stress_mpa": 34.2695
+    },
+    {
+      "length": 3.05,
+      "slenderness": 244,
+      "stress_mpa": 33.1551
+    },
+    {
+      "length": 3.1,
+      "slenderness": 248,
+      "stress_mpa": 32.0942
+    },
+    {
+      "length": 3.15,
+      "slenderness": 252,
+      "stress_mpa": 31.0834
+    },
+    {
+      "length": 3.2,
+      "slenderness": 256,
+      "stress_mpa": 30.1196
+    },
+    {
+      "length": 3.25,
+      "slenderness": 260,
+      "stress_mpa": 29.2
+    },
+    {
+      "length": 3.3,
+      "slenderness": 264,
+      "stress_mpa": 28.3219
+    },
+    {
+      "length": 3.35,
+      "slenderness": 268,
+      "stress_mpa": 27.4827
+    },
+    {
+      "length": 3.4,
+      "slenderness": 272,
+      "stress_mpa": 26.6804
+    },
+    {
+      "length": 3.45,
+      "slenderness": 276,
+      "stress_mpa": 25.9126
+    },
+    {
+      "length": 3.5,
+      "slenderness": 280,
+      "stress_mpa": 25.1776
+    },
+    {
+      "length": 3.55,
+      "slenderness": 284,
+      "stress_mpa": 24.4733
+    },
+    {
+      "length": 3.6,
+      "slenderness": 288,
+      "stress_mpa": 23.7982
+    },
+    {
+      "length": 3.65,
+      "slenderness": 292,
+      "stress_mpa": 23.1507
+    },
+    {
+      "length": 3.7,
+      "slenderness": 296,
+      "stress_mpa": 22.5292
+    },
+    {
+      "length": 3.75,
+      "slenderness": 300,
+      "stress_mpa": 21.9325
+    },
+    {
+      "length": 3.8,
+      "slenderness": 304,
+      "stress_mpa": 21.3591
+    },
+    {
+      "length": 3.85,
+      "slenderness": 308,
+      "stress_mpa": 20.8079
+    },
+    {
+      "length": 3.9,
+      "slenderness": 312,
+      "stress_mpa": 20.2778
+    },
+    {
+      "length": 3.95,
+      "slenderness": 316,
+      "stress_mpa": 19.7677
+    },
+    {
+      "length": 4.0,
+      "slenderness": 320,
+      "stress_mpa": 19.2766
+    },
+    {
+      "length": 4.05,
+      "slenderness": 324,
+      "stress_mpa": 18.8035
+    },
+    {
+      "length": 4.1,
+      "slenderness": 328,
+      "stress_mpa": 18.3477
+    },
+    {
+      "length": 4.15,
+      "slenderness": 332,
+      "stress_mpa": 17.9083
+    },
+    {
+      "length": 4.2,
+      "slenderness": 336,
+      "stress_mpa": 17.4844
+    },
+    {
+      "length": 4.25,
+      "slenderness": 340,
+      "stress_mpa": 17.0754
+    },
+    {
+      "length": 4.3,
+      "slenderness": 344,
+      "stress_mpa": 16.6806
+    },
+    {
+      "length": 4.35,
+      "slenderness": 348,
+      "stress_mpa": 16.2994
+    },
+    {
+      "length": 4.4,
+      "slenderness": 352,
+      "stress_mpa": 15.9311
+    },
+    {
+      "length": 4.45,
+      "slenderness": 356,
+      "stress_mpa": 15.5751
+    },
+    {
+      "length": 4.5,
+      "slenderness": 360,
+      "stress_mpa": 15.2309
+    },
+    {
+      "length": 4.55,
+      "slenderness": 364,
+      "stress_mpa": 14.898
+    },
+    {
+      "length": 4.6,
+      "slenderness": 368,
+      "stress_mpa": 14.5759
+    },
+    {
+      "length": 4.65,
+      "slenderness": 372,
+      "stress_mpa": 14.2641
+    },
+    {
+      "length": 4.7,
+      "slenderness": 376,
+      "stress_mpa": 13.9622
+    },
+    {
+      "length": 4.75,
+      "slenderness": 380,
+      "stress_mpa": 13.6698
+    },
+    {
+      "length": 4.8,
+      "slenderness": 384,
+      "stress_mpa": 13.3865
+    },
+    {
+      "length": 4.85,
+      "slenderness": 388,
+      "stress_mpa": 13.1119
+    },
+    {
+      "length": 4.9,
+      "slenderness": 392,
+      "stress_mpa": 12.8457
+    },
+    {
+      "length": 4.95,
+      "slenderness": 396,
+      "stress_mpa": 12.5875
+    },
+    {
+      "length": 5.0,
+      "slenderness": 400,
+      "stress_mpa": 12.337
+    },
+    {
+      "length": 5.05,
+      "slenderness": 404,
+      "stress_mpa": 12.0939
+    },
+    {
+      "length": 5.1,
+      "slenderness": 408,
+      "stress_mpa": 11.8579
+    },
+    {
+      "length": 5.15,
+      "slenderness": 412,
+      "stress_mpa": 11.6288
+    },
+    {
+      "length": 5.2,
+      "slenderness": 416,
+      "stress_mpa": 11.4063
+    },
+    {
+      "length": 5.25,
+      "slenderness": 420,
+      "stress_mpa": 11.19
+    },
+    {
+      "length": 5.3,
+      "slenderness": 424,
+      "stress_mpa": 10.9799
+    },
+    {
+      "length": 5.35,
+      "slenderness": 428,
+      "stress_mpa": 10.7756
+    },
+    {
+      "length": 5.4,
+      "slenderness": 432,
+      "stress_mpa": 10.577
+    },
+    {
+      "length": 5.45,
+      "slenderness": 436,
+      "stress_mpa": 10.3838
+    },
+    {
+      "length": 5.5,
+      "slenderness": 440,
+      "stress_mpa": 10.1959
+    },
+    {
+      "length": 5.55,
+      "slenderness": 444,
+      "stress_mpa": 10.013
+    },
+    {
+      "length": 5.6,
+      "slenderness": 448,
+      "stress_mpa": 9.835
+    },
+    {
+      "length": 5.65,
+      "slenderness": 452,
+      "stress_mpa": 9.6617
+    },
+    {
+      "length": 5.7,
+      "slenderness": 456,
+      "stress_mpa": 9.4929
+    },
+    {
+      "length": 5.75,
+      "slenderness": 460,
+      "stress_mpa": 9.3285
+    },
+    {
+      "length": 5.8,
+      "slenderness": 464,
+      "stress_mpa": 9.1684
+    },
+    {
+      "length": 5.85,
+      "slenderness": 468,
+      "stress_mpa": 9.0123
+    },
+    {
+      "length": 5.9,
+      "slenderness": 472,
+      "stress_mpa": 8.8602
+    },
+    {
+      "length": 5.95,
+      "slenderness": 476,
+      "stress_mpa": 8.712
+    },
+    {
+      "length": 6.0,
+      "slenderness": 480,
+      "stress_mpa": 8.5674
+    },
+    {
+      "length": 6.05,
+      "slenderness": 484,
+      "stress_mpa": 8.4263
+    },
+    {
+      "length": 6.1,
+      "slenderness": 488,
+      "stress_mpa": 8.2888
+    }
+  ],
+  "cases": [
+    {
+      "name": "Slender steel bar",
+      "arabic": "\u0639\u0645\u0648\u062f \u0635\u0644\u0628 \u0646\u062d\u064a\u0641",
+      "note": "A 50 mm solid steel bar, 2 m long, pinned at both ends. The slenderness passes the transition, so Euler governs and the bar fails long before yield.",
+      "input": {
+        "section": "round",
+        "d": 0.05,
+        "length": 2.0,
+        "K": 1.0,
+        "E": 200000000000.0,
+        "sy": 250000000.0,
+        "fos": 2.5
+      },
+      "result": {
+        "status": "ok",
+        "message": "",
+        "mode": "euler",
+        "area": 0.001963495408,
+        "inertia": 3.067961576e-07,
+        "radius": 0.0125,
+        "slenderness": 160,
+        "transition": 125.6637061,
+        "critical_stress": 77106284.38,
+        "critical_load": 151397.8354,
+        "yield_load": 490873.8521,
+        "allowable_load": 60559.13414,
+        "length": 2,
+        "K": 1,
+        "E": 200000000000.0,
+        "sy": 250000000,
+        "fos": 2.5
+      }
+    },
+    {
+      "name": "Stocky steel bar",
+      "arabic": "\u0639\u0645\u0648\u062f \u0635\u0644\u0628 \u0642\u0635\u064a\u0631",
+      "note": "The same bar at 0.4 m. Now the Johnson parabola applies and the critical stress sits between half the yield stress and yield itself.",
+      "input": {
+        "section": "round",
+        "d": 0.05,
+        "length": 0.4,
+        "K": 1.0,
+        "E": 200000000000.0,
+        "sy": 250000000.0,
+        "fos": 2.5
+      },
+      "result": {
+        "status": "ok",
+        "message": "",
+        "mode": "johnson",
+        "area": 0.001963495408,
+        "inertia": 3.067961576e-07,
+        "radius": 0.0125,
+        "slenderness": 32,
+        "transition": 125.6637061,
+        "critical_stress": 241894305.3,
+        "critical_load": 474958.3578,
+        "yield_load": 490873.8521,
+        "allowable_load": 189983.3431,
+        "length": 0.4,
+        "K": 1,
+        "E": 200000000000.0,
+        "sy": 250000000,
+        "fos": 2.5
+      }
+    },
+    {
+      "name": "Aluminium strut",
+      "arabic": "\u062f\u0639\u0627\u0645\u0629 \u0623\u0644\u0648\u0645\u0646\u064a\u0648\u0645",
+      "note": "30 mm aluminium bar, 1.5 m, pinned. Lower modulus means a lower transition slenderness, so aluminium buckles at a shorter length than steel of the same shape.",
+      "input": {
+        "section": "round",
+        "d": 0.03,
+        "length": 1.5,
+        "K": 1.0,
+        "E": 69000000000.0,
+        "sy": 55000000.0,
+        "fos": 2.0
+      },
+      "result": {
+        "status": "ok",
+        "message": "",
+        "mode": "euler",
+        "area": 0.0007068583471,
+        "inertia": 3.976078202e-08,
+        "radius": 0.0075,
+        "slenderness": 200,
+        "transition": 157.3649728,
+        "critical_stress": 17025067.59,
+        "critical_load": 12034.31114,
+        "yield_load": 38877.20909,
+        "allowable_load": 6017.155568,
+        "length": 1.5,
+        "K": 1,
+        "E": 69000000000.0,
+        "sy": 55000000,
+        "fos": 2
+      }
+    },
+    {
+      "name": "Timber post",
+      "arabic": "\u0639\u0645\u0648\u062f \u062e\u0634\u0628\u064a",
+      "note": "A 60 x 60 mm post, 3 m tall, fixed at the base and free at the top, so K = 2 and the effective length is twice the real height.",
+      "input": {
+        "section": "rect",
+        "d": 0.06,
+        "b": 0.06,
+        "length": 3.0,
+        "K": 2.0,
+        "E": 10000000000.0,
+        "sy": 30000000.0,
+        "fos": 3.0
+      },
+      "result": {
+        "status": "ok",
+        "message": "",
+        "mode": "euler",
+        "area": 0.0036,
+        "inertia": 1.08e-06,
+        "radius": 0.01732050808,
+        "slenderness": 346.4101615,
+        "transition": 81.11557352,
+        "critical_stress": 822467.0334,
+        "critical_load": 2960.88132,
+        "yield_load": 108000,
+        "allowable_load": 986.9604401,
+        "length": 3,
+        "K": 2,
+        "E": 10000000000.0,
+        "sy": 30000000,
+        "fos": 3
+      }
+    },
+    {
+      "name": "Steel column, fixed ends",
+      "arabic": "\u0639\u0645\u0648\u062f \u0635\u0644\u0628 \u0645\u062b\u0628\u062a \u0627\u0644\u0637\u0631\u0641\u064a\u0646",
+      "note": "Fixed ends (K = 0.5) more than double the load a pinned column carries, which is why real columns are braced at the ends.",
+      "input": {
+        "section": "round",
+        "d": 0.08,
+        "length": 3.0,
+        "K": 0.5,
+        "E": 200000000000.0,
+        "sy": 250000000.0,
+        "fos": 2.5
+      },
+      "result": {
+        "status": "ok",
+        "message": "",
+        "mode": "johnson",
+        "area": 0.005026548246,
+        "inertia": 2.010619298e-06,
+        "radius": 0.02,
+        "slenderness": 75,
+        "transition": 125.6637061,
+        "critical_stress": 205474089.2,
+        "critical_load": 1032825.423,
+        "yield_load": 1256637.061,
+        "allowable_load": 413130.1691,
+        "length": 3,
+        "K": 0.5,
+        "E": 200000000000.0,
+        "sy": 250000000,
+        "fos": 2.5
+      }
+    }
+  ]
+}
