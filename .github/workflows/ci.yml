@@ -1,0 +1,72 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: ${{ matrix.cxx }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { cc: gcc, cxx: g++ }
+          - { cc: clang, cxx: clang++ }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compiler version
+        run: ${{ matrix.cc }} --version
+      - name: Build
+        run: make CC=${{ matrix.cc }} all
+      - name: Unit tests
+        run: make CC=${{ matrix.cc }} test
+      - name: CLI agrees with theory
+        run: |
+          ./build/buckling --section round --d 0.05 --length 2 --json > out.json
+          python3 - <<'PY'
+          import json, math
+          d = json.load(open("out.json"))
+          assert d["status"] == "ok", d
+          assert d["mode"] == "euler", d["mode"]
+          assert abs(d["radius"] - 0.0125) < 1e-12
+          assert abs(d["slenderness"] - 160) < 1e-9
+          lc = math.sqrt(2 * math.pi ** 2 * 200e9 / 250e6)
+          assert abs(d["transition"] - lc) < 1e-6
+          sigma = math.pi ** 2 * 200e9 / 160 ** 2
+          assert abs(d["critical_stress"] - sigma) < 1.0
+          print("euler case ok")
+          PY
+      - name: Short column switches to Johnson
+        run: |
+          ./build/buckling --section round --d 0.05 --length 0.4 --json > short.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open("short.json"))
+          assert d["mode"] == "johnson", d["mode"]
+          assert 125e6 < d["critical_stress"] < 250e6, d["critical_stress"]
+          print("johnson case ok")
+          PY
+      - name: Bad input is rejected
+        run: |
+          if ./build/buckling --section round --d 0 --length 2; then
+            echo "zero diameter was accepted"; exit 1
+          fi
+          if ./build/buckling --section round --d 0.05 --length 2 --fos 0; then
+            echo "zero factor of safety was accepted"; exit 1
+          fi
+          echo "rejections ok"
+      - name: Demo data comes from the solver
+        run: |
+          make demo
+          python3 - <<'PY'
+          import json
+          d = json.load(open("demo_data.json"))
+          assert len(d["cases"]) == 5
+          assert len(d["curve"]) == 121
+          for c in d["cases"]:
+              assert c["result"]["status"] == "ok"
+          print("demo ok")
+          PY
